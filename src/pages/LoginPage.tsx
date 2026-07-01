@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { GithubLogo } from '@phosphor-icons/react';
 import { API_URL } from '@/lib/api';
 
+
 // Cores extraídas do SVG do protótipo
 const GREEN = '#00C68F';
 const BG = '#FBFBFB';
